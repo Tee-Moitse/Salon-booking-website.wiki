@@ -188,7 +188,7 @@ assets/
 </ul>
 <hr data-start="3771" data-end="3774">
 <h3 data-start="3776" data-end="3786">Author</h3>
-<p data-start="3787" data-end="3911"><strong data-start="3787" data-end="3802">[Your Name]</strong><br data-start="3802" data-end="3805">
+<p data-start="3787" data-end="3911"><strong data-start="3787" data-end="3802">Tetlanyo Moitse</strong><br data-start="3802" data-end="3805">
 Frontend-focused developer with an interest in <strong data-start="3852" data-end="3910">UI/UX, design systems, and real-world web applications</strong>.</p><!--EndFragment-->
 </body>
 </html>
