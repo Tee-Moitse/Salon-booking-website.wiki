@@ -64,10 +64,10 @@ The project emphasizes <strong data-start="614" data-end="688">clean UI design, 
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex w-fit flex-col-reverse">
 Usage | Color | Hex
 -- | -- | --
-Background | Ivory | #FFF8F2
-Accent | Soft Blush | #F2C6C2
-Primary CTA | Rose Gold | #C89B7B
-Text | Charcoal | #2F2F2F
+Background | Champagne | #FFF8F2
+Accent | Light Brown | #F2C6C2
+Primary CTA | Champagne | #C89B7B
+Text | Brown and Green | #2F2F2F
 
 </div></div>
 <h3 data-start="2201" data-end="2222">Design Principles</h3>
@@ -96,6 +96,12 @@ Text | Charcoal | #2F2F2F
 </li>
 <li data-start="2520" data-end="2572">
 <p data-start="2522" data-end="2572"><strong data-start="2522" data-end="2536">JavaScript</strong> — interactivity and form handling</p>
+</li>
+<li data-start="2520" data-end="2572">
+<p data-start="2522" data-end="2572"><strong data-start="2522" data-end="2536">Firebase</strong> — as the backend service for the website, to store user info and details</p>
+</li>
+<li data-start="2573" data-end="2629">
+<p data-start="2575" data-end="2629"><strong data-start="2575" data-end="2591">EmailJS</strong> — for confirmation emails</p>
 </li>
 <li data-start="2573" data-end="2629">
 <p data-start="2575" data-end="2629"><strong data-start="2575" data-end="2591">Git &amp; GitHub</strong> — version control and collaboration</p>
